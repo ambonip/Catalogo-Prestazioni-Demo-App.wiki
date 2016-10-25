@@ -10,4 +10,4 @@ Si aprirà una pagina del vostro browser con il catalogo delle prestazioni.
 Per accedere alla parte di configurazione del catalogo  andare su accedi in alto a destra (login: superuser, pw: superuser)
 
 
-La versione demo ha "precaricato" alcune cose di esempio.
+La versione demo ha "precaricato" alcuni dati di esempio.
